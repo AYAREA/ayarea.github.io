@@ -5,7 +5,7 @@
   const transitionOverlay = document.querySelector('.page-transition-overlay');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let language = 'es';
-  let season = 'spring';
+  let season = 'autumn';
   let transitioning = false;
 
   try {

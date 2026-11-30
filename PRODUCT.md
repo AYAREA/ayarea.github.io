@@ -16,18 +16,18 @@ Presentar experiencias, aprendizaje y facilitación AYAREA. La prioridad actual 
 
 ## Positioning
 
-Viaje de autor con guía nativo y acompañamiento de psico-coaching, orientado a descubrirse a uno mismo. La identidad de quienes diseñan y acompañan, sus credenciales y el programa detallado están pendientes; no inventarlos ni presentar el acompañamiento como tratamiento clínico.
+Viaje de autor con guía nativo y acompañamiento de coaching psico-espiritual, orientado a descubrirse a uno mismo. La identidad de quienes diseñan y acompañan, sus credenciales y el programa detallado están pendientes; no inventarlos ni presentar el acompañamiento como tratamiento clínico.
 
 ## Operating Context
 
-Web estática bilingüe español/inglés. Las personas eligen primavera, otoño o ambas temporadas y envían un correo preparado a hi@ayarea.com. No hay registro automático ni reserva confirmada en la web.
+Web estática bilingüe español/inglés. Las personas envían un correo preparado a hi@ayarea.com. No hay registro automático ni reserva confirmada en la web.
 
 ## Capabilities and Constraints
 
-- Glastonbury: primavera y otoño de 2027, 5 días y 4 noches, habitación individual, desayuno, almuerzo y cena, guía durante 3 días, máximo 20 personas por salida, ruta Tenerife Sur (TFS)–Bristol.
+- Glastonbury: otoño de 2027 (solo una salida), 4 noches, estancia individual, media pensión, guía conocedor de la zona durante 3 días, coaching psico-espiritual, máximo 20 personas por salida, ruta Tenerife Sur (TFS)–Bristol.
 - Fechas exactas, precio, vuelos, traslados y distribución del acompañamiento pendientes de confirmar.
 - Próximo viaje a Canarias previsto, sin fecha confirmada. Bretaña druídica prevista para 2028. Son propuestas futuras, no salidas disponibles para reserva.
-- Conservar el cambio de idioma, contacto nativo por correo y solicitudes diferenciadas por temporada.
+- Conservar el cambio de idioma, contacto nativo por correo y la salida de otoño.
 
 ## Brand Commitments
 
