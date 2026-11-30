@@ -631,13 +631,13 @@ html.page-transitioning .page-transition-overlay {
 .closing-cta:hover, .closing-cta:focus-visible,
 .cookie-actions button[data-consent="granted"]:hover,
 .cookie-actions button[data-consent="granted"]:focus-visible {
-  animation: gold-metal 2.4s linear infinite;
+  animation: gold-metal 4.8s linear infinite;
   box-shadow: inset 0 1px rgba(255, 255, 255, .35), 0 6px 22px rgba(230, 182, 70, .28);
 }
 .interest-action:hover::after, .interest-action:focus-visible::after,
 .closing-cta:hover::after, .closing-cta:focus-visible::after,
 .cookie-actions button[data-consent="granted"]:hover::after,
-.cookie-actions button[data-consent="granted"]:focus-visible::after { animation: gold-glint 1.6s ease-in-out infinite; }
+.cookie-actions button[data-consent="granted"]:focus-visible::after { animation: gold-glint 3.2s ease-in-out infinite; }
 @keyframes gold-metal { from { background-position: 0% 50%; } to { background-position: 150% 50%; } }
 @keyframes gold-glint { 0% { left: -60%; opacity: 0; } 15% { opacity: 1; } 60% { left: 120%; opacity: 1; } 61%, 100% { left: 120%; opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
@@ -824,4 +824,38 @@ html.page-transitioning .page-transition-overlay {
 @media (max-width: 860px) {
   .legend-section { padding-block: 76px; }
   .legend-grid { grid-template-columns: 1fr; gap: 24px; }
+}
+
+/* "En un vistazo": icon and text on one line, and the gold icon flashes like the buttons on hover */
+@media (min-width: 1301px) {
+  .facts-list {
+    position: absolute;
+    z-index: 3;
+    left: 33.3%;
+    top: 55%;
+    width: 26%;
+    height: 19.6%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .facts-list li { display: flex; align-items: center; gap: 1.25vw; }
+  .facts-list .fact-icon,
+  .facts-list .fact-label { position: static; width: auto; height: auto; }
+  .facts-list .fact-icon { flex: none; width: 2.1vw; height: 2.1vw; }
+}
+.facts-list li { cursor: default; }
+.facts-list li:hover .fact-icon { transform-origin: center; transform-box: fill-box; animation: gold-flash 2.8s ease-in-out infinite; }
+@keyframes gold-flash {
+  0%, 100% { stroke: #c4a060; transform: scale(1); filter: drop-shadow(0 0 0 rgba(230, 182, 70, 0)); }
+  25% { stroke: #e6b646; transform: scale(1.1); filter: drop-shadow(0 0 6px rgba(230, 170, 40, .9)); }
+  45% { stroke: #9b681f; transform: scale(1.06); filter: drop-shadow(0 0 3px rgba(230, 182, 70, .6)); }
+  70% { stroke: #f0c24e; transform: scale(1.1); filter: drop-shadow(0 0 7px rgba(240, 194, 78, .95)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .facts-list li:hover .fact-icon { animation: none; stroke: #e6b646; filter: drop-shadow(0 0 4px rgba(230, 170, 40, .8)); }
 }
