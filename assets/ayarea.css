@@ -938,3 +938,9 @@ html.page-transitioning .page-transition-overlay {
   .sessions-grid h2 { font-size: clamp(48px, 12vw, 68px); }
   .sessions-grid h2 br { display: none; }
 }
+
+/* Phones get the vertical hero image at its own 4:5 proportions, so the Tor keeps its real shape. */
+@media (max-width: 560px) {
+  .hero-landscape { height: auto; aspect-ratio: 4 / 5; }
+  .hero-landscape img { object-position: center; }
+}
