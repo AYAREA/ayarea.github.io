@@ -40,8 +40,8 @@
       ? `Glastonbury 2027 — ${seasonLabel}`
       : `Glastonbury 2027 — ${seasonLabel}`;
     const body = language === 'es'
-      ? `Hola AYAREA,\n\nMe interesa recibir información sobre Glastonbury 2027 (${seasonLabel.toLowerCase()}).\n\nGracias.`
-      : `Hello AYAREA,\n\nI would like to receive information about Glastonbury 2027 (${seasonLabel.toLowerCase()}).\n\nThank you.`;
+      ? `Hola AYAREA,\n\nQuiero apuntarme a la lista de correo para ir conociendo el viaje a Glastonbury 2027 (${seasonLabel.toLowerCase()}).\n\nGracias.`
+      : `Hello AYAREA,\n\nI would like to join the mailing list to hear more about the Glastonbury 2027 journey (${seasonLabel.toLowerCase()}).\n\nThank you.`;
     const href = `mailto:hi@ayarea.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     interestLinks.forEach(link => { link.href = href; });
   }
