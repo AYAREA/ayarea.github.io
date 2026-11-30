@@ -928,6 +928,9 @@ html.page-transitioning .page-transition-overlay {
 .sessions-dates dt { font-family: var(--font-display); font-size: clamp(24px, 2vw, 32px); font-weight: 600; line-height: 1.1; }
 .sessions-dates dd { margin: 6px 0 0; color: #454943; font-size: 16px; line-height: 1.55; }
 .sessions-cta { font-size: 22px; }
+.sessions-copy .sessions-lead { margin-bottom: 18px; color: #172521; font-family: var(--font-display); font-size: clamp(24px, 2vw, 32px); font-weight: 600; line-height: 1.2; }
+.sessions-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 36px; margin-top: 12px; }
+.sessions-actions .text-link { color: #172521; }
 @media (max-width: 860px) {
   .sessions-section { padding-block: 76px; }
   .sessions-grid { grid-template-columns: 1fr; gap: 24px; }
