@@ -859,3 +859,57 @@ html.page-transitioning .page-transition-overlay {
 @media (prefers-reduced-motion: reduce) {
   .facts-list li:hover .fact-icon { animation: none; stroke: #e6b646; filter: drop-shadow(0 0 4px rgba(230, 170, 40, .8)); }
 }
+
+/* Standard links: on hover the text and underline turn to moving gold metal, like the gold buttons */
+.text-link,
+.nav-link {
+  --metal: linear-gradient(115deg, #9b681f 0%, #e6b646 14%, #fff0a4 24%, #b67b25 36%, #f7d982 48%, #956119 60%, #e9bb58 72%, #fff0a4 84%, #a66f20 94%, #9b681f 100%);
+  background-image: var(--metal);
+  background-size: 300% 100%;
+  background-position: 0% 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+.story-grid .text-link {
+  /* Deeper bronze so the text stays readable on the light paper background. */
+  --metal: linear-gradient(115deg, #6e4712 0%, #b67b25 16%, #d9a93e 28%, #7d5216 42%, #c8922f 56%, #6a4410 70%, #b98428 84%, #7d5216 100%);
+}
+.text-link { position: relative; }
+.text-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 1px;
+  background-image: var(--metal);
+  background-size: 300% 100%;
+  opacity: 0;
+  transition: opacity 200ms ease;
+}
+.text-link:hover, .text-link:focus-visible,
+.nav-link:hover, .nav-link:focus-visible {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: gold-metal 4.8s linear infinite;
+}
+.text-link:hover, .text-link:focus-visible { border-bottom-color: transparent; }
+.text-link:hover::after, .text-link:focus-visible::after { opacity: 1; animation: gold-metal 4.8s linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .text-link:hover, .text-link:focus-visible, .text-link:hover::after,
+  .nav-link:hover, .nav-link:focus-visible { animation: none; background-position: 20% 50%; }
+}
+/* "Recibir novedades del viaje" and "Conversar sobre una experiencia para grupos" keep their text colour; the gold metal runs only around them as a frame. */
+.story-grid .text-link:hover, .story-grid .text-link:focus-visible { color: #172521; -webkit-text-fill-color: #172521; animation: none; }
+.teams-grid .text-link:hover, .teams-grid .text-link:focus-visible { color: var(--white); -webkit-text-fill-color: var(--white); animation: none; }
+.story-grid .text-link::after,
+.teams-grid .text-link::after {
+  --metal: linear-gradient(115deg, #9b681f 0%, #e6b646 14%, #fff0a4 24%, #b67b25 36%, #f7d982 48%, #956119 60%, #e9bb58 72%, #fff0a4 84%, #a66f20 94%, #9b681f 100%);
+  inset: -10px -16px -6px;
+  height: auto;
+  padding: 2px;
+  border-radius: 4px;
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
