@@ -1,0 +1,25 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "buildPath": "comp",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-11-19T06:52:13.280Z",
+        "reason": "Agent: detector mistakes section wrapper spacing for flush content; all four flagged sections have 76–84px vertical padding and an inner column with 20–32px side margins."
+      }
+    ]
+  }
+}
