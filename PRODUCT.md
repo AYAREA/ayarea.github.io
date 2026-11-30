@@ -22,17 +22,23 @@ Viaje de autor con guía nativo y acompañamiento de coaching psico-espiritual, 
 
 Web estática bilingüe español/inglés. Las personas envían un correo preparado a hi@ayarea.com. No hay registro automático ni reserva confirmada en la web.
 
+El itinerario detallado no se publica en la web: se envía a las personas interesadas a través de la lista de correo.
+
+Responsable legal de la web: Gofio Design® (Lomo Grande 41, 38579 Fasnia; hola@gofiodesign.eu). Sin NIF por ahora, al no haber actividad económica. Las estadísticas (Google Tag Manager) solo se cargan tras aceptar cookies.
+
 ## Capabilities and Constraints
 
-- Glastonbury: otoño de 2027 (solo una salida), 4 noches, estancia individual, media pensión, guía conocedor de la zona durante 3 días, coaching psico-espiritual, máximo 20 personas por salida, ruta Tenerife Sur (TFS)–Bristol.
+- Glastonbury: otoño de 2027 (solo una salida), 4 noches, estancia individual, media pensión, guía conocedor de la zona, coaching psico-espiritual, máximo 20 personas por salida, ruta Tenerife Sur (TFS)–Bristol.
 - Fechas exactas, precio, vuelos, traslados y distribución del acompañamiento pendientes de confirmar.
 - Próximo viaje a Canarias previsto, sin fecha confirmada. Bretaña druídica prevista para 2028. Son propuestas futuras, no salidas disponibles para reserva.
+- No indicar cuántos días acompaña el guía.
 - Conservar el cambio de idioma, contacto nativo por correo y la salida de otoño.
 
 ## Brand Commitments
 
 AYAREA. Lema: Transformation inside. Impact outside.
 Logo vivo seleccionado por el usuario: Raleway y anillo orbital. Conservar su identidad en el rediseño y una proporción que dé protagonismo al nombre frente al lema.
+Brillo dorado dinámico confirmado por el usuario como parte de la identidad (código en assets/ayarea.css): al pasar el ratón o con foco, los botones dorados se vuelven metal en movimiento, del bronce al champán como el anillo del logo, con un reflejo que los cruza. Los enlaces cambian texto y subrayado a ese dorado animado. Los iconos de "En un vistazo" destellan. Los botones de otro color conservan su color y llevan solo un marco dorado animado. Ritmo lento y sereno, y sin animación con movimiento reducido.
 El posicionamiento premium fue confirmado por el usuario. Los atributos de BRAND.md son una propuesta, no compromisos adicionales aprobados.
 
 ## Evidence on Hand
