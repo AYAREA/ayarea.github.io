@@ -9,7 +9,8 @@ Estado: propuesta de atributos incorporada desde la conversación. Su incorporac
 - Contacto: hi@ayarea.com.
 - Web bilingüe en español e inglés.
 - Logo vivo seleccionado: Raleway Regular 400 y anillo orbital animado. La referencia elegida utiliza inclinación de 15 grados; previamente se exploraron 10 grados.
-- Viajes de autor a Glastonbury previstos para primavera y otoño de 2027: 5 días, 4 noches, habitación individual, desayuno, almuerzo y cena, guía durante 3 días y máximo 20 personas por salida. Ruta TFS–Bristol. Fechas exactas, precio, vuelos y traslados pendientes de confirmar.
+- Viaje de autor a Glastonbury en otoño de 2027 (una sola salida): 4 noches, habitación individual, media pensión, guía conocedor de la zona, coaching psico-espiritual y máximo 20 personas. Ruta TFS–Bristol. Fechas exactas, precio, vuelos y traslados pendientes de confirmar.
+- El itinerario detallado no se publica en la web; se envía a las personas interesadas por la lista de correo.
 - Solicitudes de interés por correo; no constituyen reserva ni garantizan plaza.
 
 ## Atributos propuestos
