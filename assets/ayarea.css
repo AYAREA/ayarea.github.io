@@ -242,6 +242,7 @@ html.page-transitioning .page-transition-overlay {
   background: linear-gradient(90deg, rgba(8, 17, 18, .54), transparent 49%), linear-gradient(0deg, rgba(8, 14, 14, .52), transparent 46%);
   pointer-events: none;
 }
+.hero-landscape picture { display: contents; }
 .hero-landscape img {
   width: 100%;
   height: 100%;
@@ -665,7 +666,7 @@ html.page-transitioning .page-transition-overlay {
   .first-viewport {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "header" "hero-image" "hero-copy" "trip" "future";
+    grid-template-areas: "header" "hero-image" "hero-copy" "trip";
     aspect-ratio: auto;
     overflow: hidden;
   }
@@ -689,7 +690,7 @@ html.page-transitioning .page-transition-overlay {
   .nav-link-featured { padding: 8px 4px; }
   .language-switch { position: static; grid-area: language; width: auto; height: auto; }
   .hero-landscape { position: relative; top: auto; right: auto; bottom: auto; left: auto; grid-area: hero-image; width: 100%; height: clamp(280px, 58vw, 480px); aspect-ratio: auto; }
-  .hero-landscape img { transform: scaleY(1.55); }
+  .hero-landscape img { object-position: 55% 45%; }
   .hero-copy {
     position: relative;
     display: grid;
@@ -734,6 +735,7 @@ html.page-transitioning .page-transition-overlay {
   .season-choice button { min-height: 44px; font-size: 21px; }
   .interest-action { min-height: 58px; font-size: 26px; }
   .interest-note { font-size: 17px; text-align: left; white-space: normal; }
+  .first-viewport.comp-frame, .future-section.comp-frame { aspect-ratio: auto; }
   .future-surface { display: none; }
   .future-copy {
     position: relative;
@@ -832,9 +834,9 @@ html.page-transitioning .page-transition-overlay {
     position: absolute;
     z-index: 3;
     left: 33.3%;
-    top: 55%;
+    top: 65.56%; /* 55% before the future band moved to the end */
     width: 26%;
-    height: 19.6%;
+    height: 23.36%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -912,4 +914,33 @@ html.page-transitioning .page-transition-overlay {
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+
+/* Free sessions in Tenerife before the journey */
+.sessions-section { padding: clamp(84px, 11vw, 168px) 0; color: var(--paper-ink); background: var(--paper); }
+.sessions-grid { display: grid; grid-template-columns: .85fr 1.15fr; column-gap: clamp(42px, 8vw, 130px); row-gap: 34px; align-items: start; }
+.sessions-grid > .section-kicker { grid-column: 1 / -1; }
+.sessions-grid h2 { margin: 0; color: #172521; font-family: var(--font-display); font-size: clamp(48px, 6vw, 88px); font-weight: 400; line-height: .96; letter-spacing: -.025em; }
+.sessions-copy { max-width: 640px; color: #333832; font-size: clamp(17px, 1.4vw, 21px); line-height: 1.65; }
+.sessions-copy > p { margin: 0 0 28px; }
+.sessions-dates { display: grid; gap: 0; margin: 0 0 40px; }
+.sessions-dates > div { padding: 18px 0; border-top: 1px solid rgba(28, 35, 31, .28); }
+.sessions-dates > div:last-child { border-bottom: 1px solid rgba(28, 35, 31, .28); }
+.sessions-dates dt { font-family: var(--font-display); font-size: clamp(24px, 2vw, 32px); font-weight: 600; line-height: 1.1; }
+.sessions-dates dd { margin: 6px 0 0; color: #454943; font-size: 16px; line-height: 1.55; }
+.sessions-cta { font-size: 22px; }
+.sessions-copy .sessions-lead { margin-bottom: 18px; color: #172521; font-family: var(--font-display); font-size: clamp(24px, 2vw, 32px); font-weight: 600; line-height: 1.2; }
+.sessions-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 36px; margin-top: 12px; }
+.sessions-actions .text-link { color: #172521; }
+@media (max-width: 860px) {
+  .sessions-section { padding-block: 76px; }
+  .sessions-grid { grid-template-columns: 1fr; gap: 24px; }
+  .sessions-grid h2 { font-size: clamp(48px, 12vw, 68px); }
+  .sessions-grid h2 br { display: none; }
+}
+
+/* Phones get the vertical hero image at its own 4:5 proportions, so the Tor keeps its real shape. */
+@media (max-width: 560px) {
+  .hero-landscape { height: auto; aspect-ratio: 4 / 5; }
+  .hero-landscape img { object-position: center; }
 }
