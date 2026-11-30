@@ -689,7 +689,7 @@ html.page-transitioning .page-transition-overlay {
   .nav-link-featured { padding: 8px 4px; }
   .language-switch { position: static; grid-area: language; width: auto; height: auto; }
   .hero-landscape { position: relative; top: auto; right: auto; bottom: auto; left: auto; grid-area: hero-image; width: 100%; height: clamp(280px, 58vw, 480px); aspect-ratio: auto; }
-  .hero-landscape img { transform: scaleY(1.55); }
+  .hero-landscape img { object-position: 68% 50%; }
   .hero-copy {
     position: relative;
     display: grid;
