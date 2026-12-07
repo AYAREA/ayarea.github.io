@@ -964,3 +964,8 @@ html.page-transitioning .page-transition-overlay {
 @media (prefers-reduced-motion: reduce) {
   .interest-action, .closing-cta { animation: none; background-position: 30% 50%; }
 }
+/* Keep the slow durations on hover too, so the shine freezes where it is instead of jumping. */
+.interest-action:hover, .interest-action:focus-visible, .interest-action:active,
+.closing-cta:hover, .closing-cta:focus-visible, .closing-cta:active { animation-duration: 9.6s; }
+.interest-action:hover::after, .interest-action:focus-visible::after, .interest-action:active::after,
+.closing-cta:hover::after, .closing-cta:focus-visible::after, .closing-cta:active::after { animation-duration: 6.4s; }
