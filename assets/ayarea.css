@@ -952,11 +952,11 @@ html.page-transitioning .page-transition-overlay {
 .closing-cta::before{ opacity: 0; }
 .interest-action,
 .closing-cta{
-  animation: gold-metal 4.8s linear infinite;
+  animation: gold-metal 9.6s linear infinite;
   box-shadow: inset 0 1px rgba(255, 255, 255, .35), 0 6px 22px rgba(230, 182, 70, .28);
 }
 .interest-action::after,
-.closing-cta::after{ animation: gold-glint 3.2s ease-in-out infinite; }
+.closing-cta::after{ animation: gold-glint 6.4s ease-in-out infinite; }
 .interest-action:hover, .interest-action:focus-visible, .interest-action:active,
 .closing-cta:hover, .closing-cta:focus-visible, .closing-cta:active,
 .interest-action:hover::after, .interest-action:focus-visible::after, .interest-action:active::after,
