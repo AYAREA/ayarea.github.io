@@ -957,7 +957,7 @@ html.page-transitioning .page-transition-overlay {
 }
 .interest-action::after,
 .closing-cta::after{ animation: gold-glint 6.4s ease-in-out infinite; }
-/* On hover and focus the shine slows to 3/5 speed (site.js sets playbackRate, so it does not jump); on click it freezes. */
+/* On hover and focus the shine slows to 3/10 speed (site.js sets playbackRate, so it does not jump); on click it freezes. */
 .interest-action:active, .closing-cta:active,
 .interest-action:active::after, .closing-cta:active::after{ animation-play-state: paused; }
 @media (prefers-reduced-motion: reduce) {
