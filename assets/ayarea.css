@@ -968,31 +968,3 @@ html.page-transitioning .page-transition-overlay {
 .closing-cta:hover, .closing-cta:focus-visible, .closing-cta:active { animation-duration: 9.6s; }
 .interest-action:hover::after, .interest-action:focus-visible::after, .interest-action:active::after,
 .closing-cta:hover::after, .closing-cta:focus-visible::after, .closing-cta:active::after { animation-duration: 6.4s; }
-
-/* Large gold CTAs: while hovered (fill shine frozen), a small bright glint travels around the edge.
-   It is drawn on top of the button with an inset ring, so the button keeps its size. */
-@property --cta-ring { syntax: '<angle>'; inherits: false; initial-value: 0deg; }
-.interest-action::before,
-.closing-cta::before {
-  inset: 0;
-  z-index: 2;
-  padding: 2px;
-  border-radius: inherit;
-  filter: drop-shadow(0 0 3px rgba(255, 248, 214, .9));
-  background: conic-gradient(from var(--cta-ring), rgba(255, 255, 255, 0) 0deg, rgba(255, 248, 214, .35) 6deg, #ffffff 11deg, #fff0a4 14deg, rgba(255, 240, 164, 0) 22deg, rgba(255, 255, 255, 0) 360deg);
-  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
-  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
-  opacity: 0;
-  pointer-events: none;
-}
-.interest-action:hover::before, .interest-action:focus-visible::before, .interest-action:active::before,
-.closing-cta:hover::before, .closing-cta:focus-visible::before, .closing-cta:active::before {
-  opacity: 1;
-  animation: cta-ring 2.6s linear infinite;
-}
-@keyframes cta-ring { to { --cta-ring: 360deg; } }
-@media (prefers-reduced-motion: reduce) {
-  .interest-action:hover::before, .interest-action:focus-visible::before, .interest-action:active::before,
-  .closing-cta:hover::before, .closing-cta:focus-visible::before, .closing-cta:active::before { animation: none; }
-}
