@@ -150,6 +150,19 @@
   document.querySelectorAll('[data-year]').forEach(element => {
     element.textContent = new Date().getFullYear();
   });
+  // Large gold CTAs: slow the shine to 3/5 speed while hovered or focused, without restarting it.
+  document.querySelectorAll('.interest-action, .closing-cta').forEach(button => {
+    const setRate = rate => () => {
+      button.getAnimations({ subtree: true }).forEach(animation => {
+        if (animation.animationName === 'gold-metal' || animation.animationName === 'gold-glint') animation.playbackRate = rate;
+      });
+    };
+    button.addEventListener('pointerenter', setRate(0.6));
+    button.addEventListener('pointerleave', setRate(1));
+    button.addEventListener('focus', setRate(0.6));
+    button.addEventListener('blur', setRate(1));
+  });
+
   applyLanguage(language);
   runLogoIntro();
 })();
